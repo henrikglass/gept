@@ -92,3 +92,11 @@ You can get a list of all supportet GEPT options by running `./gept --help`:
 ## Example
 
 See the examples/ directory for an example template file.
+
+## M4 macros
+I created this project before learning about the M4 macro language. I've included a small m4-script
+under the `extras/` directory which (half-assedly) implements some of the features of GEPT in case
+relying on this small project is too much of an ask.
+
+Simply invoke m4 like this: `m4 gept.m4 my_template.c.m4 > my_expanded_file.c`
+
